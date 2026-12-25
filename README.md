@@ -9,7 +9,7 @@
 </p>
       　　
   <p align="center">
-  <a href="https://rentry.co/desIocado">𝗋𝖾𝗇𝗍𝗋𝗒</a>　　<a href="https://oumi.atabook.org">新𝖻𝗈𝗈𝗄</a>　　<a href="https://listography.com/nyanchalant">𝗅𝗂𝗌𝗍𝗈</a>　　<a href="https://colormytree.me/2026/01KBAE72CAR7TWQBWAEP48JPKZ">𝗍𝗋𝖾𝖾</a>
+  <a href="https://rentry.co/desIocado">𝗋𝖾𝗇𝗍𝗋𝗒</a>　　<a href="https://oumi.atabook.org">新𝖻𝗈𝗈𝗄</a>　　<a href="https://listography.com/nyanchalant">𝗅𝗂𝗌𝗍𝗈</a>　　
   </p>
 
      
